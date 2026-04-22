@@ -23,7 +23,7 @@ This project contains a scalable REST API and a React frontend UI for Task Manag
    NODE_ENV=development
    PORT=5000
    MONGO_URI=mongodb://localhost:27017/primetrade
-   JWT_SECRET=supersecret12345
+   JWT_SECRET=your_jwt_secret_key
    ```
 4. Start the server (Development mode):
    ```bash
